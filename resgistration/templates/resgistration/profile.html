@@ -1,0 +1,104 @@
+{% extends 'core/base.html' %}
+{% load static %}
+{% block title %}Perfil de {{ request.user.username }}{% endblock %}
+{% block content %}
+<style>
+  .profile-cover {
+    height: 160px;
+    background: linear-gradient(135deg, #343a40, #6c757d);
+    border-radius: 6px 6px 0 0;
+  }
+  .profile-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    margin-top: -75px;
+    background: #dee2e6;
+  }
+  .profile-avatar-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    color: #6c757d;
+  }
+</style>
+
+<main role="main">
+  <div class="container mb-5">
+    <div class="row mt-3">
+      <div class="col-md-8 mx-auto">
+
+        <!-- Portada y foto -->
+        <div class="profile-cover"></div>
+        <div class="px-3 pb-3 border-bottom">
+          {% if object.avatar %}
+            <img src="{{ object.avatar.url }}" alt="Foto de {{ request.user.username }}" class="profile-avatar">
+          {% else %}
+            <div class="profile-avatar profile-avatar-placeholder">{{ request.user.username|first|upper }}</div>
+          {% endif %}
+          <h2 class="mt-3 mb-0">{{ request.user.username }}</h2>
+          <p class="text-muted mb-3">{{ request.user.email }}</p>
+          <a href="#" id="btn-editar" class="btn btn-primary btn-sm">Editar perfil</a>
+          <a href="{% url 'password_change' %}" class="btn btn-outline-secondary btn-sm">Cambiar contraseña</a>
+        </div>
+
+        <!-- Pestañas -->
+        <ul class="nav nav-tabs mt-3" role="tablist">
+          <li class="nav-item">
+            <a class="nav-link {% if not form.errors %}active{% endif %}" data-toggle="tab" href="#tab-perfil" role="tab">Perfil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link {% if form.errors %}active{% endif %}" id="link-editar" data-toggle="tab" href="#tab-editar" role="tab">Editar perfil</a>
+          </li>
+        </ul>
+
+        <div class="tab-content pt-4">
+
+          <!-- Pestaña: ver perfil -->
+          <div class="tab-pane fade {% if not form.errors %}show active{% endif %}" id="tab-perfil" role="tabpanel">
+            <h5>Detalles</h5>
+            <ul class="list-unstyled">
+              <li class="mb-2"><strong>Biografía:</strong>
+                {% if object.bio %}{{ object.bio|linebreaksbr }}{% else %}<span class="text-muted">Aún no has escrito tu biografía.</span>{% endif %}
+              </li>
+              <li class="mb-2"><strong>Enlace:</strong>
+                {% if object.link %}<a href="{{ object.link }}" target="_blank" rel="noopener">{{ object.link }}</a>{% else %}<span class="text-muted">Sin enlace.</span>{% endif %}
+              </li>
+              <li class="mb-2"><strong>Email:</strong> {{ request.user.email }}</li>
+              <li class="mb-2"><strong>Miembro desde:</strong> {{ request.user.date_joined|date:"d/m/Y" }}</li>
+            </ul>
+          </div>
+
+          <!-- Pestaña: editar perfil -->
+          <div class="tab-pane fade {% if form.errors %}show active{% endif %}" id="tab-editar" role="tabpanel">
+            <form action="" method="post" enctype="multipart/form-data">{% csrf_token %}
+              {% if form.non_field_errors %}<div class="alert alert-danger">{{ form.non_field_errors }}</div>{% endif %}
+              {% for field in form %}
+                <div class="form-group">
+                  {{ field.label_tag }}
+                  {{ field }}
+                  {% for error in field.errors %}<div class="text-danger small">{{ error }}</div>{% endfor %}
+                  {% if field.help_text %}<small class="form-text text-muted">{{ field.help_text|safe }}</small>{% endif %}
+                </div>
+              {% endfor %}
+              <input type="submit" class="btn btn-primary btn-block" value="Actualizar perfil">
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+  // El botón "Editar perfil" abre la pestaña de edición
+  document.getElementById('btn-editar').addEventListener('click', function (e) {
+    e.preventDefault();
+    document.getElementById('link-editar').click();
+  });
+</script>
+{% endblock %}

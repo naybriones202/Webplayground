@@ -1,0 +1,107 @@
+
+{% if request.user.is_staff %}
+
+<style>
+    .gestor-paginas {
+        background: #171717;
+        border: 1px solid #343434;
+        border-radius: 4px;
+        margin-top: 15px;
+        margin-bottom: 25px;
+        overflow: hidden;
+    }
+
+    .gestor-titulo {
+        background: #39758c;
+        color: white;
+        padding: 9px 12px;
+        font-size: 13px;
+        font-weight: 500;
+    }
+
+    .gestor-contenido {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 12px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .gestor-enlace {
+        color: #79c8e8;
+        text-decoration: none;
+        font-size: 13px;
+    }
+
+    .gestor-enlace:hover {
+        color: white;
+        text-decoration: none;
+    }
+
+    .gestor-acciones {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .gestor-acciones a {
+        font-size: 13px;
+        text-decoration: none;
+    }
+
+    .gestor-anadir {
+        color: #79c8e8;
+    }
+
+    .gestor-anadir span {
+        color: #70bd45;
+        font-size: 17px;
+        font-weight: bold;
+    }
+
+    .gestor-modificar {
+        color: #79c8e8;
+    }
+
+    .gestor-modificar span {
+        color: #e0b341;
+        font-size: 16px;
+    }
+
+    .gestor-acciones a:hover {
+        color: white;
+    }
+</style>
+
+<div class="gestor-paginas">
+
+    <div class="gestor-titulo">
+        GESTOR DE PÁGINAS
+    </div>
+
+    <div class="gestor-contenido">
+
+        <a href="{% url 'pages' %}" class="gestor-enlace">
+            Páginas
+        </a>
+
+        <div class="gestor-acciones">
+
+            <a href="{% url 'page_create' %}" class="gestor-anadir">
+                <span>✚</span> Añadir
+            </a>
+
+            <a href="{% url 'pages' %}" class="gestor-modificar">
+                <span>✎</span> Modificar
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endif %}
+
+

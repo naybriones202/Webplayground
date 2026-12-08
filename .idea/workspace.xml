@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bf99cfa0-b777-4584-8c1d-18c973cae672" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Webplayground.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/css/main.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/img/Thumbs.db" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/img/placeholder.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/js/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.css.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.min.css.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.min.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.min.js.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/css/font-awesome.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/css/font-awesome.css.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/css/font-awesome.min.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/FontAwesome.otf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.eot" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.ttf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.woff" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.woff2" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/animated.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/bordered-pulled.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/core.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/fixed-width.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/font-awesome.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/icons.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/larger.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/list.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/mixins.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/path.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/rotated-flipped.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/screen-reader.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/stacked.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/variables.less" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_animated.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_bordered-pulled.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_core.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_fixed-width.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_icons.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_larger.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_list.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_mixins.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_path.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_rotated-flipped.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_screen-reader.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_stacked.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_variables.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/font-awesome.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.min.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.slim.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.slim.min.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.slim.min.map" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/templates/core/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/templates/core/home.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/templates/core/sample.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/core/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/mixins.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templates/pages/includes/pages_menu.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_create.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_detail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_update.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templatetags/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/templatetags/pages_extras.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pages/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/login.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_change_done.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_change_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_complete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_confirm.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_done.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_email.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/profile.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/register.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/reset_base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/views.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="5080b090-290f-4705-851a-0ad7a439abec" value="" />
+    </colors>
+  </component>
+  <component name="DjangoConsoleOptions" custom-start-script="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)">
+    <option name="myCustomStartScript" value="import sys; print('Python %s on %s' % (sys.version, sys.platform))&#10;import django; print('Django %s' % django.get_version())&#10;sys.path.extend([WORKING_DIR_AND_PYTHON_PATHS])&#10;if 'setup' in dir(django): django.setup()&#10;import django_manage_shell; django_manage_shell.run(PROJECT_ROOT)" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="129" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000001619" />
+      <entry key="MS500" value="1.0029230708746812" />
+      <entry key="S2" value="1.3438366930747039" />
+      <entry key="S5" value="2.0631244142940437" />
+      <entry key="S10" value="2.6931792331468105" />
+      <entry key="S30" value="3.442266575930506" />
+      <entry key="S60" value="3.701220434546497" />
+      <entry key="M2" value="3.8451871123069754" />
+      <entry key="M5" value="3.9367113512914207" />
+      <entry key="M10" value="3.968123040056933" />
+      <entry key="M15" value="3.9786965892679356" />
+      <entry key="M30" value="3.9893221399435865" />
+      <entry key="H1" value="3.994654511977744" />
+      <entry key="H2" value="3.9973256140684432" />
+      <entry key="H4" value="3.998662396250953" />
+      <entry key="D1" value="3.9997770089628424" />
+      <entry key="W1" value="3.9999681427393603" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.4374349447378625E-7" />
+      <entry key="MS500" value="0.04280728062392393" />
+      <entry key="S2" value="0.45486174165294596" />
+      <entry key="S5" value="0.7297124633299061" />
+      <entry key="S10" value="0.8542320898502386" />
+      <entry key="S30" value="0.9488377623825627" />
+      <entry key="S60" value="0.9740830366978797" />
+      <entry key="M2" value="0.9869564512671669" />
+      <entry key="M5" value="0.994762021165872" />
+      <entry key="M10" value="0.9973775720186774" />
+      <entry key="M15" value="0.9982509496617565" />
+      <entry key="M30" value="0.9991250920989606" />
+      <entry key="H1" value="0.9995624503246211" />
+      <entry key="H2" value="0.9997812012258588" />
+      <entry key="H4" value="0.9998905946281617" />
+      <entry key="D1" value="0.999981764940087" />
+      <entry key="W1" value="0.9999973949710825" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4374379250719357E-7" />
+      <entry key="MS500" value="0.04839528312695006" />
+      <entry key="S2" value="1.0245353661488603" />
+      <entry key="S5" value="2.339759185577973" />
+      <entry key="S10" value="3.2826087463741835" />
+      <entry key="S30" value="4.291240891887276" />
+      <entry key="S60" value="4.623608966980876" />
+      <entry key="M2" value="4.8058247679237525" />
+      <entry key="M5" value="4.920828335023949" />
+      <entry key="M10" value="4.960158126191618" />
+      <entry key="M15" value="4.9733814156495715" />
+      <entry key="M30" value="4.986661930104559" />
+      <entry key="H1" value="4.993323749886463" />
+      <entry key="H2" value="4.996660068552512" />
+      <entry key="H4" value="4.998329582353212" />
+      <entry key="D1" value="4.999721534264142" />
+      <entry key="W1" value="4.999960217642402" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Mcg1Fjp3hOu9KcmbTwc5rN4dGw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Django Server.Webplayground.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Personal/PycharmProjects/Webplayground/resgistration/templates/resgistration&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Personal\PycharmProjects\Webplayground\resgistration\templates\resgistration" />
+      <recent name="C:\Users\Personal\PycharmProjects\Webplayground" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Webplayground" type="Python.DjangoServer" factoryName="Django server">
+      <module name="Webplayground" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="webplayground.settings" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-73a66231627c-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.10968.92" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bf99cfa0-b777-4584-8c1d-18c973cae672" name="Changes" comment="" />
+      <created>1795655052759</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795655052759</updated>
+      <workItem from="1795655053717" duration="4303000" />
+      <workItem from="1795659488612" duration="176000" />
+      <workItem from="1795659695865" duration="895000" />
+      <workItem from="1795695061078" duration="419000" />
+      <workItem from="1795696460002" duration="412000" />
+      <workItem from="1796133332873" duration="439000" />
+      <workItem from="1796133794719" duration="2739000" />
+      <workItem from="1796261824780" duration="337000" />
+      <workItem from="1796300145014" duration="540000" />
+      <workItem from="1796533153298" duration="738000" />
+      <workItem from="1796657294820" duration="2022000" />
+      <workItem from="1796693495970" duration="4704000" />
+      <workItem from="1796698503495" duration="307000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

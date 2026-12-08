@@ -1,0 +1,49 @@
+{% extends 'resgistration/reset_base.html' %}
+{% block title %}Registro{% endblock %}
+
+{% block reset_body %}
+<style>
+    .reset-links {
+        margin-top: 22px;
+        font-size: 14px;
+        color: #64748b;
+    }
+    .reset-links a {
+        color: #009bd9;
+        font-weight: 600;
+        text-decoration: none;
+    }
+    .reset-links a:hover { text-decoration: underline; }
+</style>
+
+<div class="reset-icon"><i class="fas fa-user-plus"></i></div>
+<h1>Crear cuenta</h1>
+<p>Completa tus datos para registrarte y comenzar a usar la plataforma.</p>
+
+<form method="post" class="reset-form">
+    {% csrf_token %}
+
+    {% if form.non_field_errors %}
+        <div class="reset-error">{{ form.non_field_errors }}</div>
+    {% endif %}
+
+    {% for field in form %}
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% for error in field.errors %}
+            <div class="reset-field-error">{{ error }}</div>
+        {% endfor %}
+        {% if field.help_text %}
+            <div class="reset-help">{{ field.help_text|safe }}</div>
+        {% endif %}
+    {% endfor %}
+
+    <button type="submit" class="btn-reset">
+        <i class="fas fa-user-check"></i> Registrarse
+    </button>
+</form>
+
+<div class="reset-links">
+    ¿Ya tienes cuenta? <a href="{% url 'login' %}">Inicia sesión</a>
+</div>
+{% endblock %}

@@ -1,0 +1,68 @@
+{% extends 'resgistration/reset_base.html' %}
+{% block title %}Iniciar sesión{% endblock %}
+
+{% block reset_body %}
+<style>
+    .reset-success {
+        background: #dcfce7;
+        color: #166534;
+        padding: 12px;
+        border-radius: 9px;
+        font-size: 13px;
+        margin-bottom: 18px;
+        text-align: left;
+    }
+    .reset-links {
+        margin-top: 22px;
+        font-size: 14px;
+        color: #64748b;
+        line-height: 2;
+    }
+    .reset-links a {
+        color: #009bd9;
+        font-weight: 600;
+        text-decoration: none;
+    }
+    .reset-links a:hover { text-decoration: underline; }
+</style>
+
+<div class="reset-icon"><i class="fas fa-user"></i></div>
+<h1>Iniciar sesión</h1>
+<p>Ingresa tus credenciales para acceder a tu cuenta.</p>
+
+<form method="post" class="reset-form">
+    {% csrf_token %}
+
+    {% if 'register' in request.GET %}
+        <div class="reset-success">
+            Usuario registrado correctamente, ya puedes identificarte.
+        </div>
+    {% endif %}
+
+    {% if form.non_field_errors %}
+        <div class="reset-error">{{ form.non_field_errors }}</div>
+    {% endif %}
+
+    {% for field in form %}
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% for error in field.errors %}
+            <div class="reset-field-error">{{ error }}</div>
+        {% endfor %}
+        {% if field.help_text %}
+            <div class="reset-help">{{ field.help_text|safe }}</div>
+        {% endif %}
+    {% endfor %}
+
+    <input type="hidden" name="next" value="{{ next }}">
+
+    <button type="submit" class="btn-reset">
+        <i class="fas fa-sign-in-alt"></i> Acceder
+    </button>
+</form>
+
+<div class="reset-links">
+    ¿Olvidaste tu contraseña? <a href="{% url 'password_reset' %}">Restablecerla</a><br>
+    ¿No tienes cuenta? <a href="{% url 'register' %}">Regístrate</a>
+</div>
+{% endblock %}
