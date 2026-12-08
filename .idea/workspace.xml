@@ -4,120 +4,8 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="bf99cfa0-b777-4584-8c1d-18c973cae672" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/Webplayground.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/css/main.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/img/Thumbs.db" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/img/placeholder.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/js/main.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.css.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.min.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/css/bootstrap.min.css.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.js.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.bundle.min.js.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.js.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/bootstrap/js/bootstrap.min.js.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/css/font-awesome.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/css/font-awesome.css.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/css/font-awesome.min.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/FontAwesome.otf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.eot" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.ttf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.woff" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/fonts/fontawesome-webfont.woff2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/animated.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/bordered-pulled.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/core.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/fixed-width.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/font-awesome.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/icons.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/larger.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/list.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/mixins.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/path.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/rotated-flipped.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/screen-reader.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/stacked.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/less/variables.less" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_animated.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_bordered-pulled.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_core.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_fixed-width.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_icons.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_larger.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_list.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_mixins.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_path.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_rotated-flipped.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_screen-reader.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_stacked.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/_variables.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/font-awesome/scss/font-awesome.scss" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.min.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.slim.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.slim.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/static/core/vendor/jquery/jquery.slim.min.map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/templates/core/base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/templates/core/home.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/templates/core/sample.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/mixins.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templates/pages/includes/pages_menu.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_create.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_delete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_detail.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_list.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templates/pages/page_update.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templatetags/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/templatetags/pages_extras.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pages/views.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/admin.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/apps.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/forms.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/migrations/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/models.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/login.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_change_done.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_change_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_complete.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_confirm.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_done.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_email.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/password_reset_form.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/profile.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/register.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/reset_base.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/urls.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/resgistration/views.py" afterDir="false" />
+    <list default="true" id="bf99cfa0-b777-4584-8c1d-18c973cae672" name="Changes" comment="proyectoDPW">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -145,67 +33,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;naybriones202&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/naybriones202/Webplayground.git&quot;,
+    &quot;accountId&quot;: &quot;a4b59f5b-49f7-450e-9eb9-94d3c88b38fc&quot;
+  }
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000001619" />
-      <entry key="MS500" value="1.0029230708746812" />
-      <entry key="S2" value="1.3438366930747039" />
-      <entry key="S5" value="2.0631244142940437" />
-      <entry key="S10" value="2.6931792331468105" />
-      <entry key="S30" value="3.442266575930506" />
-      <entry key="S60" value="3.701220434546497" />
-      <entry key="M2" value="3.8451871123069754" />
-      <entry key="M5" value="3.9367113512914207" />
-      <entry key="M10" value="3.968123040056933" />
-      <entry key="M15" value="3.9786965892679356" />
-      <entry key="M30" value="3.9893221399435865" />
-      <entry key="H1" value="3.994654511977744" />
-      <entry key="H2" value="3.9973256140684432" />
-      <entry key="H4" value="3.998662396250953" />
-      <entry key="D1" value="3.9997770089628424" />
-      <entry key="W1" value="3.9999681427393603" />
+      <entry key="MS100" value="1.0000000000000002" />
+      <entry key="MS500" value="1.001072679257335" />
+      <entry key="S2" value="1.4400453704612497" />
+      <entry key="S5" value="2.788548979322286" />
+      <entry key="S10" value="4.105978295528328" />
+      <entry key="S30" value="5.739343962642625" />
+      <entry key="S60" value="6.319791570612753" />
+      <entry key="M2" value="6.646130402584335" />
+      <entry key="M5" value="6.854964610690926" />
+      <entry key="M10" value="6.926884898659942" />
+      <entry key="M15" value="6.951122614998256" />
+      <entry key="M30" value="6.9754940056365635" />
+      <entry key="H1" value="6.987730118975761" />
+      <entry key="H2" value="6.99386083120484" />
+      <entry key="H4" value="6.996929357614772" />
+      <entry key="D1" value="6.999488079248503" />
+      <entry key="W1" value="6.99992686486255" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.4374349447378625E-7" />
-      <entry key="MS500" value="0.04280728062392393" />
-      <entry key="S2" value="0.45486174165294596" />
-      <entry key="S5" value="0.7297124633299061" />
-      <entry key="S10" value="0.8542320898502386" />
-      <entry key="S30" value="0.9488377623825627" />
-      <entry key="S60" value="0.9740830366978797" />
-      <entry key="M2" value="0.9869564512671669" />
-      <entry key="M5" value="0.994762021165872" />
-      <entry key="M10" value="0.9973775720186774" />
-      <entry key="M15" value="0.9982509496617565" />
-      <entry key="M30" value="0.9991250920989606" />
-      <entry key="H1" value="0.9995624503246211" />
-      <entry key="H2" value="0.9997812012258588" />
-      <entry key="H4" value="0.9998905946281617" />
-      <entry key="D1" value="0.999981764940087" />
-      <entry key="W1" value="0.9999973949710825" />
+      <entry key="MS100" value="4.1702401531512984E-26" />
+      <entry key="MS500" value="8.39522254460248E-6" />
+      <entry key="S2" value="0.053827976393864545" />
+      <entry key="S5" value="0.3107443359278212" />
+      <entry key="S10" value="0.5574444689184935" />
+      <entry key="S30" value="0.8230013296906564" />
+      <entry key="S60" value="0.9071942072625115" />
+      <entry key="M2" value="0.9524674310770481" />
+      <entry key="M5" value="0.9807087580034651" />
+      <entry key="M10" value="0.990307405810673" />
+      <entry key="M15" value="0.9935277868305286" />
+      <entry key="M30" value="0.9967586402086158" />
+      <entry key="H1" value="0.9983780046698824" />
+      <entry key="H2" value="0.9991886732093608" />
+      <entry key="H4" value="0.9995942542898897" />
+      <entry key="D1" value="0.9999323642795362" />
+      <entry key="W1" value="0.9999903374741307" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4374379250719357E-7" />
-      <entry key="MS500" value="0.04839528312695006" />
-      <entry key="S2" value="1.0245353661488603" />
-      <entry key="S5" value="2.339759185577973" />
-      <entry key="S10" value="3.2826087463741835" />
-      <entry key="S30" value="4.291240891887276" />
-      <entry key="S60" value="4.623608966980876" />
-      <entry key="M2" value="4.8058247679237525" />
-      <entry key="M5" value="4.920828335023949" />
-      <entry key="M10" value="4.960158126191618" />
-      <entry key="M15" value="4.9733814156495715" />
-      <entry key="M30" value="4.986661930104559" />
-      <entry key="H1" value="4.993323749886463" />
-      <entry key="H2" value="4.996660068552512" />
-      <entry key="H4" value="4.998329582353212" />
-      <entry key="D1" value="4.999721534264142" />
-      <entry key="W1" value="4.999960217642402" />
+      <entry key="MS100" value="0.9330329915368074" />
+      <entry key="MS500" value="0.9870728528727721" />
+      <entry key="S2" value="1.394836023587703" />
+      <entry key="S5" value="2.899735319877522" />
+      <entry key="S10" value="4.486027117883983" />
+      <entry key="S30" value="6.473796753153564" />
+      <entry key="S60" value="7.17781784161445" />
+      <entry key="M2" value="7.5726717200707085" />
+      <entry key="M5" value="7.824964106753159" />
+      <entry key="M10" value="7.91177974336485" />
+      <entry key="M15" value="7.94102904361598" />
+      <entry key="M30" value="7.970435446719028" />
+      <entry key="H1" value="7.985197888813243" />
+      <entry key="H2" value="7.992593977520505" />
+      <entry key="H4" value="7.996295746005789" />
+      <entry key="D1" value="7.999382451641759" />
+      <entry key="W1" value="7.999911774575615" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -303,8 +203,21 @@
       <workItem from="1796533153298" duration="738000" />
       <workItem from="1796657294820" duration="2022000" />
       <workItem from="1796693495970" duration="4704000" />
-      <workItem from="1796698503495" duration="307000" />
+      <workItem from="1796698503495" duration="638000" />
+      <workItem from="1796699170826" duration="808000" />
+      <workItem from="1796700565972" duration="1031000" />
+      <workItem from="1796701745061" duration="256000" />
+      <workItem from="1796702103879" duration="402000" />
     </task>
+    <task id="LOCAL-00001" summary="proyectoDPW">
+      <option name="closed" value="true" />
+      <created>1796698814675</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796698814675</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -315,10 +228,26 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="proyectoDPW" />
+    <option name="LAST_COMMIT_MESSAGE" value="proyectoDPW" />
   </component>
 </project>
