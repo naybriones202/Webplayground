@@ -5,7 +5,24 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="bf99cfa0-b777-4584-8c1d-18c973cae672" name="Changes" comment="proyectoDPW">
+      <change afterPath="$PROJECT_DIR$/resgistration/migrations/0002_profile_direccion_telefono_otp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/otp_setup.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/otp_verify.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/verify_fail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/verify_sent.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/resgistration/utils.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db.sqlite3" beforeDir="false" afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/admin.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/forms.py" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/forms.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/templates/resgistration/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/login.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/templates/resgistration/profile.html" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/templates/resgistration/profile.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/tests.py" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/tests.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/resgistration/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/resgistration/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webplayground/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/webplayground/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/webplayground/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/webplayground/urls.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -145,6 +162,8 @@
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Personal\PycharmProjects\Webplayground\resgistration\templates\resgistration" />
+      <recent name="C:\Users\Personal\PycharmProjects\Webplayground\resgistration\migrations" />
+      <recent name="C:\Users\Personal\PycharmProjects\Webplayground\resgistration" />
       <recent name="C:\Users\Personal\PycharmProjects\Webplayground" />
     </key>
   </component>
@@ -207,7 +226,8 @@
       <workItem from="1796699170826" duration="808000" />
       <workItem from="1796700565972" duration="1031000" />
       <workItem from="1796701745061" duration="256000" />
-      <workItem from="1796702103879" duration="402000" />
+      <workItem from="1796702103879" duration="2072000" />
+      <workItem from="1796866065518" duration="3819000" />
     </task>
     <task id="LOCAL-00001" summary="proyectoDPW">
       <option name="closed" value="true" />

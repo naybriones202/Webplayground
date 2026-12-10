@@ -24,7 +24,20 @@ class BootstrapMixin:
 
 
 class LoginForm(BootstrapMixin, AuthenticationForm):
-    pass
+    def clean(self):
+        # Si la cuenta existe pero aún no se verificó el correo, lo avisamos
+        # (en vez del mensaje genérico de usuario/contraseña incorrectos).
+        username = self.cleaned_data.get('username')
+        password = self.cleaned_data.get('password')
+        if username and password:
+            user = User.objects.filter(username=username).first()
+            if user and not user.is_active and user.check_password(password):
+                raise forms.ValidationError(
+                    'Tu cuenta está inactiva o aún no verificada. '
+                    'Revisa tu correo y abre el enlace de verificación.',
+                    code='inactive',
+                )
+        return super().clean()
 
 
 class UserCreationFormWithEmail(BootstrapMixin, UserCreationForm):
@@ -49,10 +62,12 @@ class UserCreationFormWithEmail(BootstrapMixin, UserCreationForm):
 class ProfileForm(BootstrapMixin, forms.ModelForm):
     class Meta:
         model = Profile
-        fields = ['avatar', 'bio', 'link']
+        fields = ['avatar', 'bio', 'link', 'direccion', 'telefono']
         widgets = {
             'bio': forms.Textarea(attrs={'rows': 4, 'placeholder': 'Biografía'}),
             'link': forms.URLInput(attrs={'placeholder': 'Enlace'}),
+            'direccion': forms.TextInput(attrs={'placeholder': 'Dirección'}),
+            'telefono': forms.TextInput(attrs={'placeholder': 'Solo números, ej. +593987654321'}),
         }
 
 

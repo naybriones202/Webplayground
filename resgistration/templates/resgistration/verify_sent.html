@@ -1,0 +1,12 @@
+{% extends 'resgistration/reset_base.html' %}
+{% block title %}Revisa tu correo{% endblock %}
+
+{% block reset_body %}
+<div class="reset-icon"><i class="fas fa-envelope"></i></div>
+<h1>Revisa tu correo</h1>
+<p>Te enviamos un enlace de verificación a <strong>{{ email }}</strong>. Ábrelo para activar tu cuenta.</p>
+<p style="font-size:13px;color:#64748b;">Si no lo ves, revisa la carpeta de spam.</p>
+<div style="margin-top:22px;font-size:14px;color:#64748b;">
+    ¿Ya verificaste? <a href="{% url 'login' %}" style="color:#009bd9;font-weight:600;text-decoration:none;">Iniciar sesión</a>
+</div>
+{% endblock %}

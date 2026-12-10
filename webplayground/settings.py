@@ -28,6 +28,20 @@ ALLOWED_HOSTS = ['briones2002.pythonanywhere.com']
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 
 
+# Correo (verificación de cuenta, restablecer y cambio de contraseña).
+# Con EMAIL_HOST_USER y EMAIL_HOST_PASSWORD definidos (contraseña de aplicación
+# de Google) se envía por Gmail; si no, los correos salen por la consola.
+EMAIL_HOST_USER = os.environ.get('EMAIL_HOST_USER', '')
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD', '')
+if EMAIL_HOST_USER and EMAIL_HOST_PASSWORD:
+    EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+    EMAIL_HOST = 'smtp.gmail.com'
+    EMAIL_PORT = 587
+    EMAIL_USE_TLS = True
+    DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
+else:
+    EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+    DEFAULT_FROM_EMAIL = 'webplayground@localhost'
 # Application definition
 
 INSTALLED_APPS = [
@@ -120,6 +134,3 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 # Redirecciones de login/logout
 LOGIN_REDIRECT_URL = '/'
 LOGOUT_REDIRECT_URL = '/'
-
-# Correo: en desarrollo, los emails salen en la consola de PyCharm
-EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'

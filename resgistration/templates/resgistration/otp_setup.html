@@ -1,0 +1,21 @@
+{% extends 'resgistration/reset_base.html' %}
+{% block title %}Activar Google Authenticator{% endblock %}
+
+{% block reset_body %}
+<div class="reset-icon"><i class="fas fa-mobile-alt"></i></div>
+<h1>Google Authenticator</h1>
+<p>1. Escanea este QR con la app (o ingresa la clave <code>{{ secret }}</code>).</p>
+<img src="data:image/png;base64,{{ qr }}" alt="Código QR" style="max-width:100%;display:block;margin:0 auto 18px;">
+
+<form method="post" class="reset-form">
+    {% csrf_token %}
+    {% for message in messages %}
+        <div class="reset-error">{{ message }}</div>
+    {% endfor %}
+    <label for="code">2. Código de 6 dígitos de la app</label>
+    <input type="text" id="code" name="code" maxlength="6" inputmode="numeric" autocomplete="one-time-code" required>
+    <button type="submit" class="btn-reset">
+        <i class="fas fa-check"></i> Activar
+    </button>
+</form>
+{% endblock %}

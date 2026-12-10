@@ -34,6 +34,12 @@ urlpatterns = [
     path('accounts/', include('django.contrib.auth.urls')),
     path('accounts/', include('resgistration.urls')),
     path('admin/', admin.site.urls),
+    path('', include('core.urls')),
+    path('pages/', include('pages.urls')),
+    # Login, logout, registro, verificación, perfil, Authenticator y contraseñas
+    # viven en resgistration/urls.py (no repetirlos aquí ni incluir django.contrib.auth.urls).
+    path('accounts/', include('resgistration.urls')),
+    path('admin/', admin.site.urls),
 ]
 
 if settings.DEBUG:

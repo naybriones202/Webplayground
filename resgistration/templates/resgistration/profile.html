@@ -31,6 +31,12 @@
     <div class="row mt-3">
       <div class="col-md-8 mx-auto">
 
+        {% if messages %}
+          {% for message in messages %}
+            <div class="alert alert-{% if message.tags == 'error' %}danger{% else %}{{ message.tags|default:'info' }}{% endif %}">{{ message }}</div>
+          {% endfor %}
+        {% endif %}
+
         <!-- Portada y foto -->
         <div class="profile-cover"></div>
         <div class="px-3 pb-3 border-bottom">
@@ -43,6 +49,11 @@
           <p class="text-muted mb-3">{{ request.user.email }}</p>
           <a href="#" id="btn-editar" class="btn btn-primary btn-sm">Editar perfil</a>
           <a href="{% url 'password_change' %}" class="btn btn-outline-secondary btn-sm">Cambiar contraseña</a>
+          {% if object.otp_enabled %}
+            <span class="badge badge-success align-middle ml-2">Authenticator activo</span>
+          {% else %}
+            <a href="{% url 'otp_setup' %}" class="btn btn-outline-success btn-sm">Activar Google Authenticator</a>
+          {% endif %}
         </div>
 
         <!-- Pestañas -->
@@ -67,7 +78,16 @@
               <li class="mb-2"><strong>Enlace:</strong>
                 {% if object.link %}<a href="{{ object.link }}" target="_blank" rel="noopener">{{ object.link }}</a>{% else %}<span class="text-muted">Sin enlace.</span>{% endif %}
               </li>
+              <li class="mb-2"><strong>Dirección:</strong>
+                {% if object.direccion %}{{ object.direccion }}{% else %}<span class="text-muted">Sin dirección.</span>{% endif %}
+              </li>
+              <li class="mb-2"><strong>Teléfono:</strong>
+                {% if object.telefono %}{{ object.telefono }}{% else %}<span class="text-muted">Sin teléfono.</span>{% endif %}
+              </li>
               <li class="mb-2"><strong>Email:</strong> {{ request.user.email }}</li>
+              <li class="mb-2"><strong>Verificación en 2 pasos:</strong>
+                {% if object.otp_enabled %}Activada (Google Authenticator){% else %}Desactivada{% endif %}
+              </li>
               <li class="mb-2"><strong>Miembro desde:</strong> {{ request.user.date_joined|date:"d/m/Y" }}</li>
             </ul>
           </div>

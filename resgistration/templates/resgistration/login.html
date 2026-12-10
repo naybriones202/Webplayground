@@ -33,9 +33,9 @@
 <form method="post" class="reset-form">
     {% csrf_token %}
 
-    {% if 'register' in request.GET %}
+    {% if 'verified' in request.GET %}
         <div class="reset-success">
-            Usuario registrado correctamente, ya puedes identificarte.
+            Correo verificado correctamente, ya puedes identificarte.
         </div>
     {% endif %}
 

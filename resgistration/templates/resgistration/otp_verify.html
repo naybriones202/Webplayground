@@ -1,0 +1,20 @@
+{% extends 'resgistration/reset_base.html' %}
+{% block title %}Verificación en 2 pasos{% endblock %}
+
+{% block reset_body %}
+<div class="reset-icon"><i class="fas fa-shield-alt"></i></div>
+<h1>Verificación en 2 pasos</h1>
+<p>Ingresa el código de 6 dígitos que muestra Google Authenticator.</p>
+
+<form method="post" class="reset-form">
+    {% csrf_token %}
+    {% for message in messages %}
+        <div class="reset-error">{{ message }}</div>
+    {% endfor %}
+    <label for="code">Código</label>
+    <input type="text" id="code" name="code" maxlength="6" inputmode="numeric" autocomplete="one-time-code" required autofocus>
+    <button type="submit" class="btn-reset">
+        <i class="fas fa-check"></i> Verificar
+    </button>
+</form>
+{% endblock %}
