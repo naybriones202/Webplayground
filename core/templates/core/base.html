@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>{% block title %}{% endblock %} | Web Playground</title>
+    {% load static %}
+    <link href="{% static 'core/vendor/bootstrap/css/bootstrap.min.css' %}" rel="stylesheet">
+    <link href="{% static 'core/vendor/font-awesome/css/font-awesome.min.css' %}" rel="stylesheet" type="text/css">
+    <link href="{% static 'core/css/main.css' %}" rel="stylesheet">
+  </head>
+  <body class="bg-light d-flex flex-column min-vh-100">
+    <!-- Barra de navegación -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand font-weight-bold" href="{% url 'home' %}">Web Playground</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ned" aria-controls="ned" aria-expanded="false">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="ned">
+          <ul class="navbar-nav mr-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="{% url 'home' %}">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="{% url 'pages:pages' %}">Páginas</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            {% if not request.user.is_authenticated %}
+              <li class="nav-item mr-2">
+                <a class="btn btn-outline-light btn-sm" href="{% url 'login' %}">Acceder</a>
+              </li>
+              <li class="nav-item">
+                <a class="btn btn-primary btn-sm" href="{% url 'signup' %}">Registro</a>
+              </li>
+            {% else %}
+              <li class="nav-item d-flex align-items-center mr-3">
+                <span class="text-light small">Hola, <strong>{{ request.user.username }}</strong></span>
+              </li>
+              <li class="nav-item mr-2">
+                <a class="btn btn-outline-info btn-sm" href="{% url 'password_change' %}">Cambiar clave</a>
+              </li>
+              <li class="nav-item">
+                <form method="post" action="{% url 'logout' %}" class="d-inline">
+                  {% csrf_token %}
+                  <button type="submit" class="btn btn-outline-danger btn-sm">Salir</button>
+                </form>
+              </li>
+            {% endif %}
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <div class="flex-grow-1 py-4">
+      {% block content %}{% endblock %}
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="bg-dark text-white-50 text-center py-3 mt-auto">
+      <div class="container">
+        <small>Web Playground &mdash; Proyecto Django</small>
+      </div>
+    </footer>
+
+    <!-- Javascript -->
+    <script src="{% static 'core/vendor/jquery/jquery.min.js' %}"></script>
+    <script src="{% static 'core/vendor/bootstrap/js/bootstrap.bundle.min.js' %}"></script>
+    <script src="{% static 'core/js/main.js' %}"></script>
+  </body>
+</html>

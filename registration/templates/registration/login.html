@@ -1,0 +1,58 @@
+{% extends 'core/base.html' %}
+{% load static %}
+{% block title %}Iniciar sesión{% endblock %}
+{% block content %}
+<style>
+  .login-wrap { max-width: 400px; margin: 2.5rem auto 3rem; }
+  .login-card { background: #fff; color: #1f2a44; border: 1px solid #dfe3ee; border-top: 6px solid #3346a8; border-radius: 12px; padding: 2rem; box-shadow: 0 12px 30px rgba(31, 42, 68, .12); }
+  .login-card h3 { font-weight: 700; margin-bottom: .25rem; }
+  .login-card .intro { color: #5c6680; margin-bottom: 1.5rem; }
+  .login-card label { font-weight: 600; font-size: .9rem; }
+  .login-card .form-control { height: 46px; border-radius: 8px; }
+  .login-card .form-control:focus { border-color: #3346a8; box-shadow: 0 0 0 3px rgba(51, 70, 168, .2); }
+  .login-card .btn-login { width: 100%; height: 46px; margin-top: .5rem; border: 0; border-radius: 8px; background: #3346a8; color: #fff; font-weight: 600; }
+  .login-card .btn-login:hover, .login-card .btn-login:focus { background: #26357f; color: #fff; }
+  .login-card a { color: #3346a8; font-weight: 600; }
+  .login-links { border-top: 1px solid #dfe3ee; margin-top: 1.5rem; padding-top: 1rem; font-size: .9rem; text-align: center; }
+  .errorlist { color: #b3261e; }
+</style>
+
+<main role="main">
+  <div class="container">
+    <div class="login-wrap">
+      {% if 'verified' in request.GET %}
+        <div class="alert alert-success" role="alert">¡Correo verificado correctamente! Ya puedes iniciar sesión.</div>
+      {% endif %}
+
+      <div class="login-card">
+        <h3>Iniciar sesión</h3>
+        <p class="intro">Ingresa a tu cuenta para continuar.</p>
+
+        {% if form.non_field_errors %}
+          <div class="alert alert-danger" role="alert">Usuario/correo o contraseña incorrectos (o cuenta pendiente de verificación).</div>
+        {% endif %}
+
+        <form action="" method="post">
+          {% csrf_token %}
+          {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+
+          <div class="form-group">
+            <label for="id_username">Usuario o correo electrónico</label>
+            <input type="text" name="username" id="id_username" class="form-control" maxlength="254" autocomplete="username" autofocus required>
+          </div>
+          <div class="form-group">
+            <label for="id_password">Contraseña</label>
+            <input type="password" name="password" id="id_password" class="form-control" autocomplete="current-password" required>
+          </div>
+          <button type="submit" class="btn btn-login">Acceder</button>
+        </form>
+
+        <div class="login-links">
+          <p class="mb-2">¿Olvidaste tu contraseña? <a href="{% url 'password_reset' %}">Restáurala aquí</a></p>
+          <p class="mb-0">¿Tienes un código pendiente? <a href="{% url 'verify_email' %}">Activa tu cuenta</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

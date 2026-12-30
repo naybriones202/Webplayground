@@ -1,0 +1,53 @@
+{% extends 'core/base.html' %}
+{% load static %}
+{% block title %}Registro{% endblock %}
+{% block content %}
+<style>
+  .reg-wrap { max-width: 440px; margin: 2.5rem auto 3rem; }
+  .reg-card { background: #fff; color: #1f2a44; border: 1px solid #dfe3ee; border-top: 6px solid #3346a8; border-radius: 12px; padding: 2rem; box-shadow: 0 12px 30px rgba(31, 42, 68, .12); }
+  .reg-card h3 { font-weight: 700; margin-bottom: .25rem; }
+  .reg-card .intro { color: #5c6680; margin-bottom: 1.5rem; }
+  .reg-card label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: .35rem; }
+  .reg-card input:not([type=checkbox]):not([type=hidden]), .reg-card select, .reg-card textarea { width: 100%; min-height: 46px; padding: .5rem .75rem; border: 1px solid #c5cbdc; border-radius: 8px; }
+  .reg-card input:focus, .reg-card select:focus, .reg-card textarea:focus { outline: 0; border-color: #3346a8; box-shadow: 0 0 0 3px rgba(51, 70, 168, .2); }
+  .reg-card .help { color: #5c6680; font-size: .8rem; margin-top: .35rem; }
+  .reg-card .help ul { padding-left: 1.1rem; margin-bottom: 0; }
+  .reg-card .errorlist { color: #b3261e; font-size: .85rem; list-style: none; padding-left: 0; margin: .35rem 0 0; }
+  .reg-card .btn-reg { width: 100%; height: 46px; margin-top: .5rem; border: 0; border-radius: 8px; background: #3346a8; color: #fff; font-weight: 600; }
+  .reg-card .btn-reg:hover, .reg-card .btn-reg:focus { background: #26357f; color: #fff; }
+  .reg-card a { color: #3346a8; font-weight: 600; }
+  .reg-links { border-top: 1px solid #dfe3ee; margin-top: 1.5rem; padding-top: 1rem; font-size: .9rem; text-align: center; }
+</style>
+
+<main role="main">
+  <div class="container">
+    <div class="reg-wrap">
+      <div class="reg-card">
+        <h3>Crea tu cuenta</h3>
+        <p class="intro">Completa tus datos para registrarte.</p>
+
+        <form action="" method="post" novalidate>
+          {% csrf_token %}
+          {{ form.non_field_errors }}
+          {% for hidden in form.hidden_fields %}{{ hidden }}{% endfor %}
+
+          {% for field in form.visible_fields %}
+            <div class="form-group">
+              <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+              {{ field }}
+              {{ field.errors }}
+              {% if field.help_text %}<div class="help">{{ field.help_text|safe }}</div>{% endif %}
+            </div>
+          {% endfor %}
+
+          <button type="submit" class="btn btn-reg">Crear cuenta</button>
+        </form>
+
+        <div class="reg-links">
+          ¿Ya tienes una cuenta? <a href="{% url 'login' %}">Inicia sesión</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}
